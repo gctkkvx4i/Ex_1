@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ex 1</title>
+</head>
+<body>
+    <script>
+
+        const CURRENT_YEAR = 2025;
+        const DOLLAR_EURO = 0.8570;
+
+
+        let name = prompt("як вас звати?");
+        alert("Привiт " + name)
+
+        let yearold = prompt("Введіть ваш рік народження:");
+        let age = CURRENT_YEAR - Number(yearold);
+        alert("Вам " + age + " років!");
+
+        let dlina = prompt("введiть довжину сторони квадрата");
+        alert(4 * dlina);
+
+        let plocha = prompt("введiть площу кола");
+        alert(3.14 * (plocha * plocha));
+
+        let km = prompt("Введiть вiдстань між двома містами");
+        let hours = prompt("за скільки годин ви хочете там дістатися");
+        alert("вам потрiбно рухатись со швидкiстью " + km / hours + "кiлометрiв за годину")
+
+        let dollars = prompt("скiльки у вас долларiв");
+        alert("це " + dollars * DOLLAR_EURO + " євро")
+
+        let gb = prompt("Скiльки гигабайт на вашiй флешцi");
+        alert(parseInt(gb * 1000 / 820));
+
+        let money = prompt("Скiльки у вас грошей");
+        let price = prompt(" price chocolate");
+        alert("chocolate: " + parseInt(money / price));
+        alert("ostatok: " + money % price);
+
+    </script>
+</body>
+</html>
